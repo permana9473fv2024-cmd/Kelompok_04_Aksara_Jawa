@@ -1,0 +1,17 @@
+skenario,prapemrosesan,n,akurasi,roi_kosong
+normal,adaptive,1030,0.966,0
+normal,otsu,1030,0.899,1
+cahaya_redup,adaptive,1030,0.233,485
+cahaya_redup,otsu,1030,0.2243,0
+bayangan_gradien,adaptive,1030,0.9223,4
+bayangan_gradien,otsu,1030,0.2825,0
+buram,adaptive,1030,0.967,1
+buram,otsu,1030,0.9379,0
+miring_25deg,adaptive,1030,0.9311,0
+miring_25deg,otsu,1030,0.8583,0
+jarak_jauh,adaptive,1030,0.6854,189
+jarak_jauh,otsu,1030,0.6757,146
+noise_kamera,adaptive,1030,0.9621,1
+noise_kamera,otsu,1030,0.8971,0
+objek_asing_di_tepi,adaptive,1030,0.8068,0
+objek_asing_di_tepi,otsu,1030,0.5252,2

@@ -1,0 +1,2 @@
+model,lr,params,epochs_run,val_acc,val_macro_f1,train_time_s,cpu_latency_ms
+mobilenet,0.001,2249492,15,0.9341085271317829,0.9335948459647282,1483.9,20.62

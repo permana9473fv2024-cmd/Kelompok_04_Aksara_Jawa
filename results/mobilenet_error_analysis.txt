@@ -1,0 +1,17 @@
+10 kesalahan terbanyak (sebenarnya -> prediksi : jumlah)
+  nga -> tha : 4
+  ca -> sa : 4
+  tha -> nga : 3
+  ga -> ya : 3
+  da -> na : 3
+  ca -> dha : 3
+  ba -> nya : 3
+  wa -> pa : 2
+  la -> pa : 2
+  ka -> ba : 2
+
+Pasangan aksara mirip (saling tertukar):
+  ha<->la: ha->la=2, la->ha=0
+  pa<->ya: pa->ya=0, ya->pa=0
+  da<->dha: da->dha=1, dha->da=0
+  ta<->tha: ta->tha=0, tha->ta=0
